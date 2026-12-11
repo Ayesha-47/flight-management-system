@@ -69,7 +69,7 @@ The graph is rebuilt from the heap, allowing route analysis to reflect the curre
 | File Handling | Persisting flight records and heap data |
 | Arrays and Pointers | Implementing the underlying data structures |
 
-## How the Modules Work Together - Integration and Sinkin
+## How the Modules Work Together - Integration and Sinking
 
 1. The **BST** stores complete flight records, including ticket prices and other flight details.
 2. The **Max-Heap** maintains flights according to their departure priority.
