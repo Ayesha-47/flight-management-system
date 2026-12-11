@@ -91,42 +91,6 @@ This design demonstrates how multiple data structures can cooperate while mainta
 - A C++ compiler, such as GCC or MinGW.
 - A code editor or IDE, such as Visual Studio Code or Visual Studio.
 
-### Installation and Execution
-
-1. Clone the repository:
-
-   ```bash
-   git clone <repository-url>
-   ```
-
-2. Navigate to the project directory:
-
-   ```bash
-   cd <repository-folder>
-   ```
-
-3. Compile the project source files together using your C++ compiler. For a project with a single `main.cpp` file:
-
-   ```bash
-   g++ main.cpp -o FlightManagementSystem
-   ```
-
-   If the project contains multiple `.cpp` files, include all required source files in the compilation command.
-
-4. Run the executable:
-
-   ```bash
-   ./FlightManagementSystem
-   ```
-
-   On Windows, run:
-
-   ```bash
-   FlightManagementSystem.exe
-   ```
-
-*Note: Update the compilation command to match the actual source files and directory structure in the repository.*
-
 ## Data Persistence
 
 The system uses file handling to preserve flight data between executions.
